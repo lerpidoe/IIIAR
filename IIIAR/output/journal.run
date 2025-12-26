@@ -1,0 +1,265 @@
+{"when":1766490168,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Run Task from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766490168,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.130s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766490168,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 13576/5452)"}
+{"when":1766490168,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766490168,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.285s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766490169,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.506s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766490169,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766490169,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766490169,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[24276:python.exe]"}
+{"when":1766490170,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766490170,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766490171,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766490350,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766490350,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.113s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766490350,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 1800/22720)"}
+{"when":1766490350,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.009s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766490350,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.164s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766490351,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.435s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766490351,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766490351,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766490351,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[25940:python.exe]"}
+{"when":1766490352,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766490352,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766490353,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Consume data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.106s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.009s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 25428/22628)"}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.009s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.161s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.423s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766490357,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766490358,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[26192:python.exe]"}
+{"when":1766490358,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766490358,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766490360,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766739960,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766739960,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.154s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766739960,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.016s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 22536/21772)"}
+{"when":1766739960,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.014s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766739960,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.580s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766739961,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.877s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766739961,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766739961,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766739962,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[19140:python.exe]"}
+{"when":1766739968,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766739968,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766739969,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766740211,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766740211,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.175s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766740211,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.025s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 24504/26960)"}
+{"when":1766740211,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.018s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766740211,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.278s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766740212,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.630s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766740212,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766740212,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766740212,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28904:python.exe]"}
+{"when":1766740220,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766740220,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766740222,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766742759,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766742759,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.173s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766742759,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.026s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 10444/27104)"}
+{"when":1766742759,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.018s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766742759,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.282s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766742760,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.647s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766742760,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766742760,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766742760,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[21704:python.exe]"}
+{"when":1766742766,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766742766,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766742767,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766742874,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766742874,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.185s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766742874,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.026s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 11052/11464)"}
+{"when":1766742874,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.020s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766742874,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.270s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766742875,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.631s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766742875,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766742875,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766742875,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[13512:python.exe]"}
+{"when":1766742881,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766742881,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766742883,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766742901,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766742901,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.158s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766742901,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.025s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 28704/17464)"}
+{"when":1766742901,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.018s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766742901,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.219s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766742902,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.650s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766742902,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766742902,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766742902,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[10140:python.exe]"}
+{"when":1766742908,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766742908,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766742909,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766742998,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766742998,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.163s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766742998,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.028s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 23896/7332)"}
+{"when":1766742998,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.016s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766742998,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.258s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766742999,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.646s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766742999,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766742999,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766742999,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[4944:python.exe]"}
+{"when":1766743005,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766743005,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743006,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766743055,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766743055,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.170s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766743055,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.026s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 16672/1664)"}
+{"when":1766743056,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.020s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766743056,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.224s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766743056,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.619s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766743056,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766743056,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766743057,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[2444:python.exe]"}
+{"when":1766743062,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766743062,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743064,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766743108,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766743108,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.174s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766743108,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.027s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 19496/25208)"}
+{"when":1766743108,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.021s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766743109,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.230s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766743109,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.630s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766743109,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766743109,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766743110,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[22372:python.exe]"}
+{"when":1766743115,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766743115,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743117,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766743189,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766743189,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.175s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766743189,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.026s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 23700/27940)"}
+{"when":1766743189,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.019s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766743190,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.233s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766743190,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.613s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766743190,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766743190,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766743191,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[5648:python.exe]"}
+{"when":1766743196,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766743196,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743198,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.148s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.024s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 7840/24084)"}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.025s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.211s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766743346,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.611s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766743347,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766743347,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766743347,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[27944:python.exe]"}
+{"when":1766743355,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766743355,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743357,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766743603,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766743603,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.191s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766743603,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.028s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 11052/23668)"}
+{"when":1766743603,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.017s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766743603,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.230s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766743604,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.649s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766743604,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766743604,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766743604,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[29424:python.exe]"}
+{"when":1766743613,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766743613,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766743615,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766744243,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766744243,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.173s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766744243,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.023s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 2032/7540)"}
+{"when":1766744243,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.014s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766744244,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.288s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766744244,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.642s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766744244,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766744244,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766744245,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[3880:python.exe]"}
+{"when":1766744255,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766744255,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766744256,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766745892,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.170s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.020s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 21708/13144)"}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.016s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.230s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.657s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766745893,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766745895,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[10476:python.exe]"}
+{"when":1766745905,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766745905,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766745906,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766746166,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Consume data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766746166,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.181s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766746166,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.026s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 23424/25948)"}
+{"when":1766746166,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.018s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766746167,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.230s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766746167,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.648s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766746167,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766746167,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766746168,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[14376:python.exe]"}
+{"when":1766746174,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766746174,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766746175,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766746216,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Consume data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766746217,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.194s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766746217,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.020s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 28176/21868)"}
+{"when":1766746217,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.017s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766746217,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.274s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766746218,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.640s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766746218,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766746218,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766746218,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[320:python.exe]"}
+{"when":1766746224,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766746224,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 1 to 0 ... map[]"}
+{"when":1766746224,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766746224,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766760185,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766760185,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.132s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766760185,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 25244/25056)"}
+{"when":1766760185,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.011s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766760186,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.186s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766760186,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.517s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766760186,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766760186,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766760186,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[29964:python.exe]"}
+{"when":1766760187,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766760187,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766760188,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.125s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.011s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 27172/26272)"}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.146s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.438s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766760194,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766760195,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[24956:python.exe]"}
+{"when":1766760195,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was FAILURE, reason: exit status 1","comment":"rcc point of view"}
+{"when":1766760195,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766760196,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766760307,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Produce data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766760307,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.141s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766760307,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.010s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 26300/25152)"}
+{"when":1766760307,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.013s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766760307,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.145s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766760308,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.440s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766760308,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766760308,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766760308,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[28036:python.exe]"}
+{"when":1766760316,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766760316,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766760318,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}
+{"when":1766760397,"controller":"rcc.robocorpcode","event":"start task","detail":"name=Consume data from=c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\robot.yaml","comment":"at task environment setup"}
+{"when":1766760397,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 00/15 v17.28.4 0.117s Context: \"E1552542\" \u003cEMRSN\\E1552542@PHCORPLBWX7LD4\u003e [windows_amd64/Microsoft Windows [Version 10.0.22631.6345]]."}
+{"when":1766760397,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 01/15 v17.28.4 0.012s Fresh [shared mode] holotree environment 0cd734b8-fd35-f115-a261-96c8de0609d9. (parent/pid: 24884/30192)"}
+{"when":1766760397,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 02/15 v17.28.4 0.010s Holotree blueprint is \"b69ad203ef197eb3\" [windows_amd64 with 11 workers on 12 CPUs from \"conda.yaml\"]."}
+{"when":1766760398,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 14/15 v17.28.4 0.142s Restore space from library [with 11 workers on 12 CPUs; with compression: true]."}
+{"when":1766760398,"controller":"rcc.robocorpcode","event":"environment","detail":"build","comment":"Progress: 15/15 v17.28.4 0.422s Fresh holotree done [with 11 workers on 12 CPUs]."}
+{"when":1766760398,"controller":"rcc.robocorpcode","event":"start","detail":"robot","comment":"started"}
+{"when":1766760398,"controller":"rcc.robocorpcode","event":"run","detail":"robot","comment":"task run"}
+{"when":1766760398,"controller":"rcc.robocorpcode","event":"processes","detail":"updated","comment":"count from 0 to 1 ... map[7040:python.exe]"}
+{"when":1766760405,"controller":"rcc.robocorpcode","event":"robot exit","detail":"From rcc \"v17.28.4\" (controller: \"RobocorpCode\") point of view, \"actual main robot run\" was SUCCESS.","comment":"rcc point of view"}
+{"when":1766760405,"controller":"rcc.robocorpcode","event":"processes","detail":"final","comment":"count: 0"}
+{"when":1766760406,"controller":"rcc.robocorpcode","event":"stop","detail":"robot","comment":"done"}

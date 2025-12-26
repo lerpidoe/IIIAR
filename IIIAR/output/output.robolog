@@ -1,0 +1,1507 @@
+V 0.0.4
+T 2025-12-26T14:46:39.281+00:00
+ID 1|af87587a-e269-11f0-bd81-f44eb4b4d1cc
+I "sys.platform=win32"
+I "python=3.12.11 | packaged by conda-forge | (main, Jun  4 2025, 14:29:09) [MSC v.1943 64 bit (AMD64)]"
+M a:"consumer.py"
+SR a|0.02
+M c:"Collect tasks"
+M d:"setup"
+M e:""
+P b:c|d|e|e|0
+ST b|0.02
+M f:"regular"
+M g:"\nCollecting tasks from: consumer.py\n"
+C f|g|0.02
+M h:"PASS"
+ET h|e|1.378
+M j:"consume_traffic_data"
+M k:"consumer"
+M l:"c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\consumer.py"
+M m:null
+P i:j|k|l|m|8
+ST i|1.378
+M n:"======================== "
+C f|n|1.378
+M o:"Running: "
+C f|o|1.378
+M p:"task_name"
+C p|j|1.378
+M q:" =========================\n"
+C f|q|1.378
+M r:"METHOD"
+SE i|r|1.382
+M s:"stderr"
+M t:"INFO:root:Processing traffic data work items...\n"
+C s|t|1.382
+M v:"process_traffic_data"
+M w:"lib.WorkItems"
+M x:"c:\\Users\\E1552542\\OneDrive - Emerson\\Robots\\IIIAR\\lib\\WorkItems.py"
+P u:v|w|x|e|5
+SE u|r|1.383
+M z:"for item in workitems.inputs"
+P y:z|w|x|e|7
+M A:"FOR"
+SE y|A|1.383
+M C:"Step: for item in workitems.inputs"
+P B:C|w|x|e|7
+M D:"FOR_STEP"
+SE B|D|1.384
+M E:"item"
+M F:"Input"
+M G:"Input[id=0,payload={\"traffic_data\": {\"country\":  ... ear\": 2011, \"rate\": 3.69293}},files=[],state=None,saved=True]"
+EA E|F|G
+M I:"WorkItem.payload"
+M J:"robocorp.workitems._workitem"
+M K:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\robocorp\\workitems\\_workitem.py"
+P H:I|J|K|e|53
+SE H|r|1.384
+P L:I|J|K|e|55
+M M:"dict"
+M N:"{'traffic_data': {'country': 'VCT', 'year': 2011, 'rate': 3.69293}}"
+R L|M|N|1.384
+EE r|h|1.384
+P O:v|w|x|e|8
+M P:"traffic_data"
+M Q:"{'country': 'VCT', 'year': 2011, 'rate': 3.69293}"
+AS O|P|M|Q|1.384
+M S:"if len(traffic_data['country']) == 3"
+P R:S|w|x|e|9
+M T:"IF_SCOPE"
+SE R|T|1.384
+M V:"post_traffic_data_to_sales_system"
+P U:V|w|x|e|26
+SE U|r|1.384
+EA P|M|Q
+P W:V|w|x|e|28
+M X:"url"
+M Y:"str"
+M Z:"'https://robocorp.com/inhuman-insurance-inc/sales-system-api'"
+AS W|X|Y|Z|1.384
+M 1:"post"
+M 2:"requests.api"
+M 3:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\requests\\api.py"
+P 0:1|2|3|e|103
+SE 0|r|1.384
+EA X|Y|Z
+M 4:"data"
+M 5:"NoneType"
+M 6:"None"
+EA 4|5|6
+M 7:"json"
+EA 7|M|Q
+M 8:"kwargs"
+M 9:"{}"
+EA 8|M|9
+P aa:1|2|3|e|115
+M ab:"Response"
+M ac:"<Response [200]>"
+R aa|ab|ac|1.853
+EE r|h|1.853
+P ad:V|w|x|e|29
+M ae:"response"
+AS ad|ae|ab|ac|1.853
+M ag:"Response.json"
+M ah:"requests.models"
+M ai:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\requests\\models.py"
+P af:ag|ah|ai|e|947
+SE af|r|1.853
+EA 8|M|9
+P aj:ag|ah|ai|e|976
+M ak:"{'message': 'Resource stored successfully.', 'status': 200}"
+R aj|M|ak|1.853
+EE r|h|1.853
+P al:V|w|x|e|30
+M am:"tuple"
+M an:"(200, {'message': 'Resource stored successfully.', 'status': 200})"
+R al|am|an|1.853
+EE r|h|1.853
+M ap:"HTTPResponse.closed"
+M aq:"urllib3.response"
+M ar:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\urllib3\\response.py"
+P ao:ap|aq|ar|e|1284
+SE ao|r|1.853
+P as:ap|aq|ar|e|1290
+M at:"bool"
+M au:"True"
+R as|at|au|1.853
+EE r|h|1.853
+M aw:"if status == 200"
+P av:aw|w|x|e|11
+SE av|T|1.853
+M ax:"status"
+M ay:"int"
+M az:"200"
+EA ax|ay|az
+M aB:"Input.done"
+P aA:aB|J|K|e|448
+SE aA|r|1.853
+M aC:"INFO:robocorp.workitems._adapters._file:Releasing item '0' with COMPLETED state and exception: None\n"
+C s|aC|1.853
+EE r|h|1.857
+EE T|h|1.857
+EE T|h|1.857
+EE D|h|1.857
+SE B|D|1.857
+M aD:"Input[id=1,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.13947}},files=[],state=None,saved=True]"
+EA E|F|aD
+SE H|r|1.857
+M aE:"{'traffic_data': {'country': 'SWError', 'year': 2019, 'rate': 3.13947}}"
+R L|M|aE|1.857
+EE r|h|1.857
+M aF:"{'country': 'SWError', 'year': 2019, 'rate': 3.13947}"
+AS O|P|M|aF|1.857
+M aH:"else (to if len(traffic_data['country']) == 3)"
+P aG:aH|w|x|e|9
+M aI:"ELSE_SCOPE"
+SE aG|aI|1.857
+SE H|r|1.857
+R L|M|aE|1.857
+EE r|h|1.857
+M aK:"Input.fail"
+P aJ:aK|J|K|e|459
+SE aJ|r|1.857
+M aL:"exception_type"
+M aM:"'BUSINESS'"
+EA aL|Y|aM
+M aN:"code"
+M aO:"'INVALID_TRAFFIC_DATA'"
+EA aN|Y|aO
+M aP:"message"
+EA aP|M|aE
+M aQ:"INFO:robocorp.workitems._adapters._file:Releasing item '1' with FAILED state and exception: {'type': 'BUSINESS', 'code': 'INVALID_TRAFFIC_DATA', 'message': {'traffic_data': {'country': 'SWError', 'year': 2019, 'rate': 3.13947}}}\n"
+C s|aQ|1.858
+EE r|h|1.858
+EE aI|h|1.858
+EE D|h|1.858
+SE B|D|1.858
+M aR:"Input[id=2,payload={\"traffic_data\": {\"country\":  ... ear\": 2018, \"rate\": 3.61718}},files=[],state=None,saved=True]"
+EA E|F|aR
+SE H|r|1.858
+M aS:"{'traffic_data': {'country': 'SWE', 'year': 2018, 'rate': 3.61718}}"
+R L|M|aS|1.858
+EE r|h|1.858
+M aT:"{'country': 'SWE', 'year': 2018, 'rate': 3.61718}"
+AS O|P|M|aT|1.858
+SE R|T|1.858
+SE U|r|1.858
+EA P|M|aT
+AS W|X|Y|Z|1.858
+SE 0|r|1.858
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|aT
+EA 8|M|9
+M aU:"<Response [500]>"
+R aa|ab|aU|2.004
+EE r|h|2.004
+AS ad|ae|ab|aU|2.004
+SE af|r|2.004
+EA 8|M|9
+M aV:"{'message': 'Internal error.', 'status': 500}"
+R aj|M|aV|2.004
+EE r|h|2.004
+M aW:"(500, {'message': 'Internal error.', 'status': 500})"
+R al|am|aW|2.004
+EE r|h|2.004
+SE ao|r|2.004
+R as|at|au|2.004
+EE r|h|2.004
+M aY:"else (to if status == 200)"
+P aX:aY|w|x|e|11
+SE aX|aI|2.007
+M aZ:"500"
+EA ax|ay|aZ
+SE aJ|r|2.007
+M a0:"'APPLICATION'"
+EA aL|Y|a0
+M a1:"'TRAFFIC_DATA_POST_FAILED'"
+EA aN|Y|a1
+M a2:"'Internal error.'"
+EA aP|Y|a2
+M a3:"INFO:robocorp.workitems._adapters._file:Releasing item '2' with FAILED state and exception: {'type': 'APPLICATION', 'code': 'TRAFFIC_DATA_POST_FAILED', 'message': 'Internal error.'}\n"
+C s|a3|2.007
+EE r|h|2.007
+EE aI|h|2.009
+EE T|h|2.009
+EE D|h|2.009
+SE B|D|2.009
+M a4:"Input[id=3,payload={\"traffic_data\": {\"country\":  ... ear\": 2018, \"rate\": 4.52394}},files=[],state=None,saved=True]"
+EA E|F|a4
+SE H|r|2.009
+M a5:"{'traffic_data': {'country': 'SVN', 'year': 2018, 'rate': 4.52394}}"
+R L|M|a5|2.009
+EE r|h|2.009
+M a6:"{'country': 'SVN', 'year': 2018, 'rate': 4.52394}"
+AS O|P|M|a6|2.009
+SE R|T|2.009
+SE U|r|2.009
+EA P|M|a6
+AS W|X|Y|Z|2.009
+SE 0|r|2.009
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|a6
+EA 8|M|9
+R aa|ab|ac|2.138
+EE r|h|2.138
+AS ad|ae|ab|ac|2.138
+SE af|r|2.138
+EA 8|M|9
+R aj|M|ak|2.138
+EE r|h|2.138
+R al|am|an|2.138
+EE r|h|2.138
+SE ao|r|2.138
+R as|at|au|2.138
+EE r|h|2.138
+SE av|T|2.138
+EA ax|ay|az
+SE aA|r|2.138
+M a7:"INFO:robocorp.workitems._adapters._file:Releasing item '3' with COMPLETED state and exception: None\n"
+C s|a7|2.138
+EE r|h|2.147
+EE T|h|2.147
+EE T|h|2.147
+EE D|h|2.147
+SE B|D|2.147
+M a8:"Input[id=4,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 2.08609}},files=[],state=None,saved=True]"
+EA E|F|a8
+SE H|r|2.147
+M a9:"{'traffic_data': {'country': 'SGP', 'year': 2019, 'rate': 2.08609}}"
+R L|M|a9|2.147
+EE r|h|2.147
+M ba:"{'country': 'SGP', 'year': 2019, 'rate': 2.08609}"
+AS O|P|M|ba|2.147
+SE R|T|2.147
+SE U|r|2.147
+EA P|M|ba
+AS W|X|Y|Z|2.147
+SE 0|r|2.147
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|ba
+EA 8|M|9
+R aa|ab|ac|2.287
+EE r|h|2.287
+AS ad|ae|ab|ac|2.287
+SE af|r|2.287
+EA 8|M|9
+R aj|M|ak|2.287
+EE r|h|2.287
+R al|am|an|2.287
+EE r|h|2.287
+SE ao|r|2.287
+R as|at|au|2.287
+EE r|h|2.287
+SE av|T|2.287
+EA ax|ay|az
+SE aA|r|2.287
+M bb:"INFO:robocorp.workitems._adapters._file:Releasing item '4' with COMPLETED state and exception: None\n"
+C s|bb|2.287
+EE r|h|2.3
+EE T|h|2.3
+EE T|h|2.3
+EE D|h|2.3
+SE B|D|2.3
+M bc:"Input[id=5,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 2.12302}},files=[],state=None,saved=True]"
+EA E|F|bc
+SE H|r|2.3
+M bd:"{'traffic_data': {'country': 'NOR', 'year': 2019, 'rate': 2.12302}}"
+R L|M|bd|2.3
+EE r|h|2.3
+M be:"{'country': 'NOR', 'year': 2019, 'rate': 2.12302}"
+AS O|P|M|be|2.3
+SE R|T|2.3
+SE U|r|2.301
+EA P|M|be
+AS W|X|Y|Z|2.301
+SE 0|r|2.301
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|be
+EA 8|M|9
+R aa|ab|ac|2.443
+EE r|h|2.443
+AS ad|ae|ab|ac|2.443
+SE af|r|2.444
+EA 8|M|9
+R aj|M|ak|2.444
+EE r|h|2.444
+R al|am|an|2.444
+EE r|h|2.444
+SE ao|r|2.444
+R as|at|au|2.444
+EE r|h|2.444
+SE av|T|2.445
+EA ax|ay|az
+SE aA|r|2.445
+M bf:"INFO:robocorp.workitems._adapters._file:Releasing item '5' with COMPLETED state and exception: None\n"
+C s|bf|2.445
+EE r|h|2.445
+EE T|h|2.446
+EE T|h|2.446
+EE D|h|2.446
+SE B|D|2.446
+M bg:"Input[id=6,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.98313}},files=[],state=None,saved=True]"
+EA E|F|bg
+SE H|r|2.446
+M bh:"{'traffic_data': {'country': 'NLD', 'year': 2019, 'rate': 3.98313}}"
+R L|M|bh|2.446
+EE r|h|2.446
+M bi:"{'country': 'NLD', 'year': 2019, 'rate': 3.98313}"
+AS O|P|M|bi|2.446
+SE R|T|2.446
+SE U|r|2.446
+EA P|M|bi
+AS W|X|Y|Z|2.447
+SE 0|r|2.447
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bi
+EA 8|M|9
+R aa|ab|ac|2.601
+EE r|h|2.601
+AS ad|ae|ab|ac|2.601
+SE af|r|2.601
+EA 8|M|9
+R aj|M|ak|2.601
+EE r|h|2.601
+R al|am|an|2.601
+EE r|h|2.601
+SE ao|r|2.601
+R as|at|au|2.601
+EE r|h|2.601
+SE av|T|2.601
+EA ax|ay|az
+SE aA|r|2.601
+M bj:"INFO:robocorp.workitems._adapters._file:Releasing item '6' with COMPLETED state and exception: None\n"
+C s|bj|2.601
+EE r|h|2.601
+EE T|h|2.601
+EE T|h|2.606
+EE D|h|2.606
+SE B|D|2.606
+M bk:"Input[id=7,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 4.10715}},files=[],state=None,saved=True]"
+EA E|F|bk
+SE H|r|2.606
+M bl:"{'traffic_data': {'country': 'MLT', 'year': 2019, 'rate': 4.10715}}"
+R L|M|bl|2.606
+EE r|h|2.606
+M bm:"{'country': 'MLT', 'year': 2019, 'rate': 4.10715}"
+AS O|P|M|bm|2.606
+SE R|T|2.606
+SE U|r|2.606
+EA P|M|bm
+AS W|X|Y|Z|2.606
+SE 0|r|2.607
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bm
+EA 8|M|9
+R aa|ab|ac|2.779
+EE r|h|2.779
+AS ad|ae|ab|ac|2.779
+SE af|r|2.779
+EA 8|M|9
+R aj|M|ak|2.779
+EE r|h|2.779
+R al|am|an|2.779
+EE r|h|2.779
+SE ao|r|2.779
+R as|at|au|2.779
+EE r|h|2.779
+SE av|T|2.779
+EA ax|ay|az
+SE aA|r|2.779
+M bn:"INFO:robocorp.workitems._adapters._file:Releasing item '7' with COMPLETED state and exception: None\n"
+C s|bn|2.779
+EE r|h|2.785
+EE T|h|2.785
+EE T|h|2.785
+EE D|h|2.785
+SE B|D|2.785
+M bo:"Input[id=8,payload={\"traffic_data\": {\"country\":  ... year\": 2019, \"rate\": 1.6277}},files=[],state=None,saved=True]"
+EA E|F|bo
+SE H|r|2.785
+M bp:"{'traffic_data': {'country': 'MDV', 'year': 2019, 'rate': 1.6277}}"
+R L|M|bp|2.785
+EE r|h|2.785
+M bq:"{'country': 'MDV', 'year': 2019, 'rate': 1.6277}"
+AS O|P|M|bq|2.785
+SE R|T|2.785
+SE U|r|2.785
+EA P|M|bq
+AS W|X|Y|Z|2.785
+SE 0|r|2.785
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bq
+EA 8|M|9
+R aa|ab|ac|2.919
+EE r|h|2.919
+AS ad|ae|ab|ac|2.919
+SE af|r|2.919
+EA 8|M|9
+R aj|M|ak|2.919
+EE r|h|2.919
+R al|am|an|2.919
+EE r|h|2.919
+SE ao|r|2.919
+R as|at|au|2.919
+EE r|h|2.93
+SE av|T|2.93
+EA ax|ay|az
+SE aA|r|2.93
+M br:"INFO:robocorp.workitems._adapters._file:Releasing item '8' with COMPLETED state and exception: None\n"
+C s|br|2.93
+EE r|h|2.93
+EE T|h|2.93
+EE T|h|2.932
+EE D|h|2.932
+SE B|D|2.933
+M bs:"Input[id=9,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 4.07499}},files=[],state=None,saved=True]"
+EA E|F|bs
+SE H|r|2.933
+M bt:"{'traffic_data': {'country': 'LUX', 'year': 2019, 'rate': 4.07499}}"
+R L|M|bt|2.933
+EE r|h|2.933
+M bu:"{'country': 'LUX', 'year': 2019, 'rate': 4.07499}"
+AS O|P|M|bu|2.933
+SE R|T|2.933
+SE U|r|2.933
+EA P|M|bu
+AS W|X|Y|Z|2.933
+SE 0|r|2.933
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bu
+EA 8|M|9
+R aa|ab|ac|3.084
+EE r|h|3.084
+AS ad|ae|ab|ac|3.084
+SE af|r|3.084
+EA 8|M|9
+R aj|M|ak|3.084
+EE r|h|3.084
+R al|am|an|3.085
+EE r|h|3.085
+SE ao|r|3.085
+R as|at|au|3.085
+EE r|h|3.085
+SE av|T|3.087
+EA ax|ay|az
+SE aA|r|3.087
+M bv:"INFO:robocorp.workitems._adapters._file:Releasing item '9' with COMPLETED state and exception: None\n"
+C s|bv|3.087
+EE r|h|3.088
+EE T|h|3.088
+EE T|h|3.088
+EE D|h|3.088
+SE B|D|3.088
+M bw:"Input[id=10,payload={\"traffic_data\": {\"country\":  ... ear\": 2008, \"rate\": 3.52918}},files=[],state=None,saved=True]"
+EA E|F|bw
+SE H|r|3.088
+M bx:"{'traffic_data': {'country': 'LCA', 'year': 2008, 'rate': 3.52918}}"
+R L|M|bx|3.088
+EE r|h|3.089
+M by:"{'country': 'LCA', 'year': 2008, 'rate': 3.52918}"
+AS O|P|M|by|3.089
+SE R|T|3.089
+SE U|r|3.089
+EA P|M|by
+AS W|X|Y|Z|3.089
+SE 0|r|3.089
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|by
+EA 8|M|9
+R aa|ab|ac|3.219
+EE r|h|3.219
+AS ad|ae|ab|ac|3.219
+SE af|r|3.219
+EA 8|M|9
+R aj|M|ak|3.219
+EE r|h|3.219
+R al|am|an|3.219
+EE r|h|3.219
+SE ao|r|3.219
+R as|at|au|3.219
+EE r|h|3.219
+SE av|T|3.219
+EA ax|ay|az
+SE aA|r|3.219
+M bz:"INFO:robocorp.workitems._adapters._file:Releasing item '10' with COMPLETED state and exception: None\n"
+C s|bz|3.219
+EE r|h|3.226
+EE T|h|3.226
+EE T|h|3.226
+EE D|h|3.226
+SE B|D|3.227
+M bA:"Input[id=11,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 1.92481}},files=[],state=None,saved=True]"
+EA E|F|bA
+SE H|r|3.227
+M bB:"{'traffic_data': {'country': 'KIR', 'year': 2019, 'rate': 1.92481}}"
+R L|M|bB|3.227
+EE r|h|3.227
+M bC:"{'country': 'KIR', 'year': 2019, 'rate': 1.92481}"
+AS O|P|M|bC|3.227
+SE R|T|3.227
+SE U|r|3.227
+EA P|M|bC
+AS W|X|Y|Z|3.227
+SE 0|r|3.227
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bC
+EA 8|M|9
+R aa|ab|ac|3.355
+EE r|h|3.355
+AS ad|ae|ab|ac|3.355
+SE af|r|3.355
+EA 8|M|9
+R aj|M|ak|3.355
+EE r|h|3.355
+R al|am|an|3.355
+EE r|h|3.355
+SE ao|r|3.355
+R as|at|au|3.355
+EE r|h|3.355
+SE av|T|3.355
+EA ax|ay|az
+SE aA|r|3.355
+M bD:"INFO:robocorp.workitems._adapters._file:Releasing item '11' with COMPLETED state and exception: None\n"
+C s|bD|3.355
+EE r|h|3.368
+EE T|h|3.368
+EE T|h|3.368
+EE D|h|3.368
+SE B|D|3.368
+M bE:"Input[id=12,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.59908}},files=[],state=None,saved=True]"
+EA E|F|bE
+SE H|r|3.369
+M bF:"{'traffic_data': {'country': 'JPN', 'year': 2019, 'rate': 3.59908}}"
+R L|M|bF|3.369
+EE r|h|3.369
+M bG:"{'country': 'JPN', 'year': 2019, 'rate': 3.59908}"
+AS O|P|M|bG|3.369
+SE R|T|3.369
+SE U|r|3.369
+EA P|M|bG
+AS W|X|Y|Z|3.369
+SE 0|r|3.369
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bG
+EA 8|M|9
+R aa|ab|ac|3.487
+EE r|h|3.487
+AS ad|ae|ab|ac|3.487
+SE af|r|3.487
+EA 8|M|9
+R aj|M|ak|3.487
+EE r|h|3.487
+R al|am|an|3.487
+EE r|h|3.487
+SE ao|r|3.487
+R as|at|au|3.487
+EE r|h|3.487
+SE av|T|3.502
+EA ax|ay|az
+SE aA|r|3.502
+M bH:"INFO:robocorp.workitems._adapters._file:Releasing item '12' with COMPLETED state and exception: None\n"
+C s|bH|3.502
+EE r|h|3.503
+EE T|h|3.503
+EE T|h|3.503
+EE D|h|3.503
+SE B|D|3.503
+M bI:"Input[id=13,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.90874}},files=[],state=None,saved=True]"
+EA E|F|bI
+SE H|r|3.503
+M bJ:"{'traffic_data': {'country': 'ISR', 'year': 2019, 'rate': 3.90874}}"
+R L|M|bJ|3.504
+EE r|h|3.504
+M bK:"{'country': 'ISR', 'year': 2019, 'rate': 3.90874}"
+AS O|P|M|bK|3.504
+SE R|T|3.504
+SE U|r|3.504
+EA P|M|bK
+AS W|X|Y|Z|3.504
+SE 0|r|3.504
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bK
+EA 8|M|9
+R aa|ab|ac|3.637
+EE r|h|3.637
+AS ad|ae|ab|ac|3.637
+SE af|r|3.637
+EA 8|M|9
+R aj|M|ak|3.637
+EE r|h|3.637
+R al|am|an|3.637
+EE r|h|3.637
+SE ao|r|3.637
+R as|at|au|3.637
+EE r|h|3.637
+SE av|T|3.637
+EA ax|ay|az
+SE aA|r|3.637
+M bL:"INFO:robocorp.workitems._adapters._file:Releasing item '13' with COMPLETED state and exception: None\n"
+C s|bL|3.637
+EE r|h|3.644
+EE T|h|3.644
+EE T|h|3.644
+EE D|h|3.644
+SE B|D|3.644
+M bM:"Input[id=14,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 2.04915}},files=[],state=None,saved=True]"
+EA E|F|bM
+SE H|r|3.644
+M bN:"{'traffic_data': {'country': 'ISL', 'year': 2019, 'rate': 2.04915}}"
+R L|M|bN|3.644
+EE r|h|3.644
+M bO:"{'country': 'ISL', 'year': 2019, 'rate': 2.04915}"
+AS O|P|M|bO|3.644
+SE R|T|3.644
+SE U|r|3.644
+EA P|M|bO
+AS W|X|Y|Z|3.644
+SE 0|r|3.644
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bO
+EA 8|M|9
+R aa|ab|ac|3.791
+EE r|h|3.791
+AS ad|ae|ab|ac|3.791
+SE af|r|3.792
+EA 8|M|9
+R aj|M|ak|3.792
+EE r|h|3.792
+R al|am|an|3.792
+EE r|h|3.792
+SE ao|r|3.792
+R as|at|au|3.792
+EE r|h|3.792
+SE av|T|3.793
+EA ax|ay|az
+SE aA|r|3.793
+M bP:"INFO:robocorp.workitems._adapters._file:Releasing item '14' with COMPLETED state and exception: None\n"
+C s|bP|3.793
+EE r|h|3.794
+EE T|h|3.794
+EE T|h|3.794
+EE D|h|3.794
+SE B|D|3.794
+M bQ:"Input[id=15,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.13364}},files=[],state=None,saved=True]"
+EA E|F|bQ
+SE H|r|3.794
+M bR:"{'traffic_data': {'country': 'IRL', 'year': 2019, 'rate': 3.13364}}"
+R L|M|bR|3.794
+EE r|h|3.794
+M bS:"{'country': 'IRL', 'year': 2019, 'rate': 3.13364}"
+AS O|P|M|bS|3.794
+SE R|T|3.794
+SE U|r|3.794
+EA P|M|bS
+AS W|X|Y|Z|3.794
+SE 0|r|3.794
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bS
+EA 8|M|9
+R aa|ab|ac|3.936
+EE r|h|3.936
+AS ad|ae|ab|ac|3.936
+SE af|r|3.936
+EA 8|M|9
+R aj|M|ak|3.936
+EE r|h|3.936
+R al|am|an|3.936
+EE r|h|3.936
+SE ao|r|3.936
+R as|at|au|3.936
+EE r|h|3.936
+SE av|T|3.936
+EA ax|ay|az
+SE aA|r|3.936
+M bT:"INFO:robocorp.workitems._adapters._file:Releasing item '15' with COMPLETED state and exception: None\n"
+C s|bT|3.936
+EE r|h|3.936
+EE T|h|3.95
+EE T|h|3.95
+EE D|h|3.95
+SE B|D|3.95
+M bU:"Input[id=16,payload={\"traffic_data\": {\"country\":  ... ear\": 2006, \"rate\": 4.61297}},files=[],state=None,saved=True]"
+EA E|F|bU
+SE H|r|3.95
+M bV:"{'traffic_data': {'country': 'GTM', 'year': 2006, 'rate': 4.61297}}"
+R L|M|bV|3.95
+EE r|h|3.95
+M bW:"{'country': 'GTM', 'year': 2006, 'rate': 4.61297}"
+AS O|P|M|bW|3.95
+SE R|T|3.95
+SE U|r|3.95
+EA P|M|bW
+AS W|X|Y|Z|3.95
+SE 0|r|3.95
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|bW
+EA 8|M|9
+R aa|ab|aU|4.1
+EE r|h|4.1
+AS ad|ae|ab|aU|4.1
+SE af|r|4.1
+EA 8|M|9
+R aj|M|aV|4.1
+EE r|h|4.1
+R al|am|aW|4.1
+EE r|h|4.1
+SE ao|r|4.1
+R as|at|au|4.1
+EE r|h|4.1
+SE aX|aI|4.1
+EA ax|ay|aZ
+SE aJ|r|4.1
+EA aL|Y|a0
+EA aN|Y|a1
+EA aP|Y|a2
+M bX:"INFO:robocorp.workitems._adapters._file:Releasing item '16' with FAILED state and exception: {'type': 'APPLICATION', 'code': 'TRAFFIC_DATA_POST_FAILED', 'message': 'Internal error.'}\n"
+C s|bX|4.1
+EE r|h|4.1
+EE aI|h|4.109
+EE T|h|4.109
+EE D|h|4.109
+SE B|D|4.109
+M bY:"Input[id=17,payload={\"traffic_data\": {\"country\":  ... ear\": 2014, \"rate\": 4.59137}},files=[],state=None,saved=True]"
+EA E|F|bY
+SE H|r|4.109
+M bZ:"{'traffic_data': {'country': 'GRD', 'year': 2014, 'rate': 4.59137}}"
+R L|M|bZ|4.109
+EE r|h|4.109
+M b0:"{'country': 'GRD', 'year': 2014, 'rate': 4.59137}"
+AS O|P|M|b0|4.11
+SE R|T|4.11
+SE U|r|4.11
+EA P|M|b0
+AS W|X|Y|Z|4.11
+SE 0|r|4.11
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|b0
+EA 8|M|9
+R aa|ab|ac|4.304
+EE r|h|4.305
+AS ad|ae|ab|ac|4.305
+SE af|r|4.305
+EA 8|M|9
+R aj|M|ak|4.305
+EE r|h|4.305
+R al|am|an|4.305
+EE r|h|4.305
+SE ao|r|4.305
+R as|at|au|4.305
+EE r|h|4.305
+SE av|T|4.307
+EA ax|ay|az
+SE aA|r|4.307
+M b1:"INFO:robocorp.workitems._adapters._file:Releasing item '17' with COMPLETED state and exception: None\n"
+C s|b1|4.307
+EE r|h|4.307
+EE T|h|4.307
+EE T|h|4.307
+EE D|h|4.307
+SE B|D|4.307
+M b2:"Input[id=18,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.21187}},files=[],state=None,saved=True]"
+EA E|F|b2
+SE H|r|4.307
+M b3:"{'traffic_data': {'country': 'GBR', 'year': 2019, 'rate': 3.21187}}"
+R L|M|b3|4.308
+EE r|h|4.308
+M b4:"{'country': 'GBR', 'year': 2019, 'rate': 3.21187}"
+AS O|P|M|b4|4.308
+SE R|T|4.308
+SE U|r|4.308
+EA P|M|b4
+AS W|X|Y|Z|4.308
+SE 0|r|4.308
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|b4
+EA 8|M|9
+R aa|ab|ac|4.436
+EE r|h|4.436
+AS ad|ae|ab|ac|4.436
+SE af|r|4.436
+EA 8|M|9
+R aj|M|ak|4.436
+EE r|h|4.436
+R al|am|an|4.436
+EE r|h|4.436
+SE ao|r|4.436
+R as|at|au|4.436
+EE r|h|4.436
+SE av|T|4.436
+EA ax|ay|az
+SE aA|r|4.436
+M b5:"INFO:robocorp.workitems._adapters._file:Releasing item '18' with COMPLETED state and exception: None\n"
+C s|b5|4.436
+EE r|h|4.436
+EE T|h|4.436
+EE T|h|4.436
+EE D|h|4.436
+SE B|D|4.444
+M b6:"Input[id=19,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 0.15972}},files=[],state=None,saved=True]"
+EA E|F|b6
+SE H|r|4.444
+M b7:"{'traffic_data': {'country': 'FSM', 'year': 2019, 'rate': 0.15972}}"
+R L|M|b7|4.444
+EE r|h|4.444
+M b8:"{'country': 'FSM', 'year': 2019, 'rate': 0.15972}"
+AS O|P|M|b8|4.444
+SE R|T|4.444
+SE U|r|4.444
+EA P|M|b8
+AS W|X|Y|Z|4.444
+SE 0|r|4.444
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|b8
+EA 8|M|9
+R aa|ab|ac|4.585
+EE r|h|4.585
+AS ad|ae|ab|ac|4.586
+SE af|r|4.586
+EA 8|M|9
+R aj|M|ak|4.586
+EE r|h|4.586
+R al|am|an|4.586
+EE r|h|4.586
+SE ao|r|4.586
+R as|at|au|4.586
+EE r|h|4.586
+SE av|T|4.588
+EA ax|ay|az
+SE aA|r|4.588
+M b9:"INFO:robocorp.workitems._adapters._file:Releasing item '19' with COMPLETED state and exception: None\n"
+C s|b9|4.588
+EE r|h|4.589
+EE T|h|4.589
+EE T|h|4.589
+EE D|h|4.589
+SE B|D|4.589
+M ca:"Input[id=20,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.88637}},files=[],state=None,saved=True]"
+EA E|F|ca
+SE H|r|4.589
+M cb:"{'traffic_data': {'country': 'FIN', 'year': 2019, 'rate': 3.88637}}"
+R L|M|cb|4.589
+EE r|h|4.589
+M cc:"{'country': 'FIN', 'year': 2019, 'rate': 3.88637}"
+AS O|P|M|cc|4.589
+SE R|T|4.589
+SE U|r|4.589
+EA P|M|cc
+AS W|X|Y|Z|4.589
+SE 0|r|4.589
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cc
+EA 8|M|9
+R aa|ab|ac|4.735
+EE r|h|4.735
+AS ad|ae|ab|ac|4.735
+SE af|r|4.735
+EA 8|M|9
+R aj|M|ak|4.735
+EE r|h|4.735
+R al|am|an|4.735
+EE r|h|4.735
+SE ao|r|4.735
+R as|at|au|4.735
+EE r|h|4.735
+SE av|T|4.735
+EA ax|ay|az
+SE aA|r|4.735
+M cd:"INFO:robocorp.workitems._adapters._file:Releasing item '20' with COMPLETED state and exception: None\n"
+C s|cd|4.735
+EE r|h|4.735
+EE T|h|4.735
+EE T|h|4.735
+EE D|h|4.741
+SE B|D|4.741
+M ce:"Input[id=21,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 4.46408}},files=[],state=None,saved=True]"
+EA E|F|ce
+SE H|r|4.741
+M cf:"{'traffic_data': {'country': 'EST', 'year': 2019, 'rate': 4.46408}}"
+R L|M|cf|4.741
+EE r|h|4.741
+M cg:"{'country': 'EST', 'year': 2019, 'rate': 4.46408}"
+AS O|P|M|cg|4.741
+SE R|T|4.741
+SE U|r|4.741
+EA P|M|cg
+AS W|X|Y|Z|4.741
+SE 0|r|4.741
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cg
+EA 8|M|9
+R aa|ab|ac|4.869
+EE r|h|4.869
+AS ad|ae|ab|ac|4.869
+SE af|r|4.869
+EA 8|M|9
+R aj|M|ak|4.869
+EE r|h|4.869
+R al|am|an|4.869
+EE r|h|4.869
+SE ao|r|4.869
+R as|at|au|4.869
+EE r|h|4.869
+SE av|T|4.869
+EA ax|ay|az
+SE aA|r|4.869
+M ch:"INFO:robocorp.workitems._adapters._file:Releasing item '21' with COMPLETED state and exception: None\n"
+C s|ch|4.869
+EE r|h|4.869
+EE T|h|4.869
+EE T|h|4.869
+EE D|h|4.876
+SE B|D|4.876
+M ci:"Input[id=22,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.91405}},files=[],state=None,saved=True]"
+EA E|F|ci
+SE H|r|4.876
+M cj:"{'traffic_data': {'country': 'ESP', 'year': 2019, 'rate': 3.91405}}"
+R L|M|cj|4.876
+EE r|h|4.876
+M ck:"{'country': 'ESP', 'year': 2019, 'rate': 3.91405}"
+AS O|P|M|ck|4.876
+SE R|T|4.876
+SE U|r|4.876
+EA P|M|ck
+AS W|X|Y|Z|4.876
+SE 0|r|4.877
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|ck
+EA 8|M|9
+R aa|ab|aU|5.022
+EE r|h|5.022
+AS ad|ae|ab|aU|5.022
+SE af|r|5.022
+EA 8|M|9
+R aj|M|aV|5.022
+EE r|h|5.022
+R al|am|aW|5.022
+EE r|h|5.022
+SE ao|r|5.022
+R as|at|au|5.022
+EE r|h|5.022
+SE aX|aI|5.022
+EA ax|ay|aZ
+SE aJ|r|5.022
+EA aL|Y|a0
+EA aN|Y|a1
+EA aP|Y|a2
+M cl:"INFO:robocorp.workitems._adapters._file:Releasing item '22' with FAILED state and exception: {'type': 'APPLICATION', 'code': 'TRAFFIC_DATA_POST_FAILED', 'message': 'Internal error.'}\n"
+C s|cl|5.022
+EE r|h|5.022
+EE aI|h|5.032
+EE T|h|5.032
+EE D|h|5.032
+SE B|D|5.033
+M cm:"Input[id=23,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.69833}},files=[],state=None,saved=True]"
+EA E|F|cm
+SE H|r|5.033
+M cn:"{'traffic_data': {'country': 'DNK', 'year': 2019, 'rate': 3.69833}}"
+R L|M|cn|5.033
+EE r|h|5.033
+M co:"{'country': 'DNK', 'year': 2019, 'rate': 3.69833}"
+AS O|P|M|co|5.033
+SE R|T|5.033
+SE U|r|5.033
+EA P|M|co
+AS W|X|Y|Z|5.033
+SE 0|r|5.033
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|co
+EA 8|M|9
+R aa|ab|aU|5.163
+EE r|h|5.163
+AS ad|ae|ab|aU|5.163
+SE af|r|5.163
+EA 8|M|9
+R aj|M|aV|5.163
+EE r|h|5.163
+R al|am|aW|5.163
+EE r|h|5.163
+SE ao|r|5.163
+R as|at|au|5.163
+EE r|h|5.163
+SE aX|aI|5.163
+EA ax|ay|aZ
+SE aJ|r|5.163
+EA aL|Y|a0
+EA aN|Y|a1
+EA aP|Y|a2
+M cp:"INFO:robocorp.workitems._adapters._file:Releasing item '23' with FAILED state and exception: {'type': 'APPLICATION', 'code': 'TRAFFIC_DATA_POST_FAILED', 'message': 'Internal error.'}\n"
+C s|cp|5.163
+EE r|h|5.163
+EE aI|h|5.169
+EE T|h|5.169
+EE D|h|5.169
+SE B|D|5.169
+M cq:"Input[id=24,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 3.78353}},files=[],state=None,saved=True]"
+EA E|F|cq
+SE H|r|5.169
+M cr:"{'traffic_data': {'country': 'DEU', 'year': 2019, 'rate': 3.78353}}"
+R L|M|cr|5.169
+EE r|h|5.169
+M cs:"{'country': 'DEU', 'year': 2019, 'rate': 3.78353}"
+AS O|P|M|cs|5.169
+SE R|T|5.169
+SE U|r|5.169
+EA P|M|cs
+AS W|X|Y|Z|5.169
+SE 0|r|5.169
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cs
+EA 8|M|9
+R aa|ab|ac|5.305
+EE r|h|5.305
+AS ad|ae|ab|ac|5.305
+SE af|r|5.305
+EA 8|M|9
+R aj|M|ak|5.305
+EE r|h|5.305
+R al|am|an|5.305
+EE r|h|5.305
+SE ao|r|5.305
+R as|at|au|5.305
+EE r|h|5.305
+SE av|T|5.307
+EA ax|ay|az
+SE aA|r|5.307
+M ct:"INFO:robocorp.workitems._adapters._file:Releasing item '24' with COMPLETED state and exception: None\n"
+C s|ct|5.307
+EE r|h|5.307
+EE T|h|5.308
+EE T|h|5.308
+EE D|h|5.308
+SE B|D|5.308
+M cu:"Input[id=25,payload={\"traffic_data\": {\"country\":  ... year\": 2013, \"rate\": 4.9831}},files=[],state=None,saved=True]"
+EA E|F|cu
+SE H|r|5.308
+M cv:"{'traffic_data': {'country': 'CYP', 'year': 2013, 'rate': 4.9831}}"
+R L|M|cv|5.308
+EE r|h|5.308
+M cw:"{'country': 'CYP', 'year': 2013, 'rate': 4.9831}"
+AS O|P|M|cw|5.308
+SE R|T|5.308
+SE U|r|5.308
+EA P|M|cw
+AS W|X|Y|Z|5.308
+SE 0|r|5.308
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cw
+EA 8|M|9
+R aa|ab|ac|5.44
+EE r|h|5.44
+AS ad|ae|ab|ac|5.44
+SE af|r|5.44
+EA 8|M|9
+R aj|M|ak|5.44
+EE r|h|5.44
+R al|am|an|5.441
+EE r|h|5.441
+SE ao|r|5.441
+R as|at|au|5.441
+EE r|h|5.441
+SE av|T|5.442
+EA ax|ay|az
+SE aA|r|5.442
+M cx:"INFO:robocorp.workitems._adapters._file:Releasing item '25' with COMPLETED state and exception: None\n"
+C s|cx|5.442
+EE r|h|5.443
+EE T|h|5.443
+EE T|h|5.443
+EE D|h|5.443
+SE B|D|5.443
+M cy:"Input[id=26,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 2.24644}},files=[],state=None,saved=True]"
+EA E|F|cy
+SE H|r|5.443
+M cz:"{'traffic_data': {'country': 'CHE', 'year': 2019, 'rate': 2.24644}}"
+R L|M|cz|5.443
+EE r|h|5.443
+M cA:"{'country': 'CHE', 'year': 2019, 'rate': 2.24644}"
+AS O|P|M|cA|5.443
+SE R|T|5.443
+SE U|r|5.443
+EA P|M|cA
+AS W|X|Y|Z|5.443
+SE 0|r|5.443
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cA
+EA 8|M|9
+R aa|ab|ac|5.569
+EE r|h|5.569
+AS ad|ae|ab|ac|5.569
+SE af|r|5.569
+EA 8|M|9
+R aj|M|ak|5.569
+EE r|h|5.569
+R al|am|an|5.569
+EE r|h|5.569
+SE ao|r|5.569
+R as|at|au|5.569
+EE r|h|5.569
+SE av|T|5.569
+EA ax|ay|az
+SE aA|r|5.569
+M cB:"INFO:robocorp.workitems._adapters._file:Releasing item '26' with COMPLETED state and exception: None\n"
+C s|cB|5.569
+EE r|h|5.569
+EE T|h|5.569
+EE T|h|5.569
+EE D|h|5.574
+SE B|D|5.574
+M cC:"Input[id=27,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 4.86592}},files=[],state=None,saved=True]"
+EA E|F|cC
+SE H|r|5.574
+M cD:"{'traffic_data': {'country': 'AUT', 'year': 2019, 'rate': 4.86592}}"
+R L|M|cD|5.574
+EE r|h|5.574
+M cE:"{'country': 'AUT', 'year': 2019, 'rate': 4.86592}"
+AS O|P|M|cE|5.574
+SE R|T|5.574
+SE U|r|5.574
+EA P|M|cE
+AS W|X|Y|Z|5.574
+SE 0|r|5.574
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cE
+EA 8|M|9
+R aa|ab|ac|5.708
+EE r|h|5.708
+AS ad|ae|ab|ac|5.708
+SE af|r|5.708
+EA 8|M|9
+R aj|M|ak|5.708
+EE r|h|5.708
+R al|am|an|5.708
+EE r|h|5.708
+SE ao|r|5.708
+R as|at|au|5.708
+EE r|h|5.708
+SE av|T|5.71
+EA ax|ay|az
+SE aA|r|5.71
+M cF:"INFO:robocorp.workitems._adapters._file:Releasing item '27' with COMPLETED state and exception: None\n"
+C s|cF|5.711
+EE r|h|5.711
+EE T|h|5.711
+EE T|h|5.711
+EE D|h|5.711
+SE B|D|5.711
+M cG:"Input[id=28,payload={\"traffic_data\": {\"country\":  ... ear\": 2019, \"rate\": 4.93914}},files=[],state=None,saved=True]"
+EA E|F|cG
+SE H|r|5.711
+M cH:"{'traffic_data': {'country': 'AUS', 'year': 2019, 'rate': 4.93914}}"
+R L|M|cH|5.711
+EE r|h|5.712
+M cI:"{'country': 'AUS', 'year': 2019, 'rate': 4.93914}"
+AS O|P|M|cI|5.712
+SE R|T|5.712
+SE U|r|5.712
+EA P|M|cI
+AS W|X|Y|Z|5.712
+SE 0|r|5.712
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cI
+EA 8|M|9
+R aa|ab|ac|5.835
+EE r|h|5.835
+AS ad|ae|ab|ac|5.835
+SE af|r|5.835
+EA 8|M|9
+R aj|M|ak|5.835
+EE r|h|5.835
+R al|am|an|5.835
+EE r|h|5.835
+SE ao|r|5.835
+R as|at|au|5.835
+EE r|h|5.835
+SE av|T|5.835
+EA ax|ay|az
+SE aA|r|5.835
+M cJ:"INFO:robocorp.workitems._adapters._file:Releasing item '28' with COMPLETED state and exception: None\n"
+C s|cJ|5.835
+EE r|h|5.835
+EE T|h|5.835
+EE T|h|5.835
+EE D|h|5.846
+SE B|D|5.846
+M cK:"Input[id=29,payload={\"traffic_data\": {\"country\": \"ATG\", \"year\": 2019, \"rate\": 0.0}},files=[],state=None,saved=True]"
+EA E|F|cK
+SE H|r|5.846
+M cL:"{'traffic_data': {'country': 'ATG', 'year': 2019, 'rate': 0.0}}"
+R L|M|cL|5.846
+EE r|h|5.846
+M cM:"{'country': 'ATG', 'year': 2019, 'rate': 0.0}"
+AS O|P|M|cM|5.846
+SE R|T|5.846
+SE U|r|5.847
+EA P|M|cM
+AS W|X|Y|Z|5.847
+SE 0|r|5.847
+EA X|Y|Z
+EA 4|5|6
+EA 7|M|cM
+EA 8|M|9
+R aa|ab|ac|5.969
+EE r|h|5.969
+AS ad|ae|ab|ac|5.969
+SE af|r|5.969
+EA 8|M|9
+R aj|M|ak|5.969
+EE r|h|5.969
+R al|am|an|5.969
+EE r|h|5.969
+SE ao|r|5.969
+R as|at|au|5.969
+EE r|h|5.969
+SE av|T|5.969
+EA ax|ay|az
+SE aA|r|5.969
+M cN:"INFO:robocorp.workitems._adapters._file:Releasing item '29' with COMPLETED state and exception: None\n"
+C s|cN|5.969
+EE r|h|5.969
+EE T|h|5.969
+EE T|h|5.969
+EE D|h|5.984
+EE A|h|5.984
+EE r|h|5.984
+M cO:"INFO:root:Successfully processed traffic data work items.\n"
+C s|cO|5.984
+EE r|h|5.984
+C p|j|5.985
+M cP:" status: "
+C f|cP|5.986
+M cQ:"PASS\n"
+C f|cQ|5.986
+M cR:"================================================================================\n"
+C f|cR|5.986
+ET h|e|5.986
+M cT:"Teardown tasks"
+M cU:"teardown"
+P cS:cT|cU|e|e|0
+ST cS|5.986
+M cV:"Process snapshot"
+SPS cV|5.986
+M cW:"System information:\nMemory: Total: 15.2 G, Available: 2.3 G, Used: 85.1 %\nCPUs: 12"
+P cX:e|e|e|e|0
+L I|cW|cX|0|6.119
+M cY:"Current Process: python.exe (pid: 7040, status: running)\nCommand Line: C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\python.exe -m robocorp.tasks run consumer.py\nStarted: 22:46:38\nParent pid: 30192\nResident Set Size: 54.5 M\nVirtual Memory Size: 41.4 M"
+L I|cY|cX|0|6.134
+M cZ:"OutputToPortThread|Thread ID: 29816 (daemon)"
+STD cZ|6.134
+M c0:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\threading.py"
+M c1:"_bootstrap"
+M c2:"self._bootstrap_inner()"
+TBE c0|1032|c1|c2
+M c3:"self"
+M c4:"Thread"
+M c5:"<Thread(OutputToPortThread, started daemon 29816)>"
+TBV c3|c4|c5
+M c6:"_bootstrap_inner"
+M c7:"self.run()"
+TBE c0|1075|c6|c7
+TBV c3|c4|c5
+M c8:"run"
+M c9:"self._target(*self._args, **self._kwargs)"
+TBE c0|1012|c8|c9
+TBV c3|c4|c5
+M da:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\robocorp\\tasks\\_log_output_setup.py"
+M db:"write_in_thread"
+M dc:"msg = q.get()"
+TBE da|73|db|dc
+M dd:"msg"
+M de:"'ST cS|5.966\\n'"
+TBV dd|Y|de
+M df:"client_socket"
+M dg:"socket"
+M dh:"<socket.socket fd=676, family=2, type=1, proto=0, laddr=('127.0.0.1', 51558), raddr=('127.0.0.1', 55587)>"
+TBV df|dg|dh
+M di:"log"
+M dj:"module"
+M dk:"<module 'robocorp.log' from 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\__init__.py'>"
+TBV di|dj|dk
+M dl:"port_in_env"
+M dm:"'55587'"
+TBV dl|Y|dm
+M dn:"q"
+M do:"Queue"
+M dp:"<queue.Queue object at 0x000001C4EC2AC380>"
+TBV dn|do|dp
+M dq:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\queue.py"
+M dr:"get"
+M ds:"self.not_empty.wait()"
+TBE dq|171|dr|ds
+TBV c3|do|dp
+M dt:"block"
+TBV dt|at|au
+M du:"timeout"
+TBV du|5|6
+M dv:"wait"
+M dw:"waiter.acquire()"
+TBE c0|355|dv|dw
+M dx:"Condition"
+M dy:"<Condition(<unlocked _thread.lock object at 0x000001C4EB9E2440>, 1)>"
+TBV c3|dx|dy
+TBV du|5|6
+M dz:"waiter"
+M dA:"lock"
+M dB:"<locked _thread.lock object at 0x000001C4EB9E1100>"
+TBV dz|dA|dB
+M dC:"saved_state"
+TBV dC|5|6
+M dD:"gotit"
+M dE:"False"
+TBV dD|at|dE
+ETD 6.134
+M dF:"MainThread|Thread ID: 16368 (non daemon)"
+STD dF|6.134
+M dG:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\robocorp\\log\\__init__.py"
+M dH:"process_snapshot"
+M dI:"robo_logger.process_snapshot()"
+TBE dG|268|dH|dI
+M dJ:"logger_instances"
+M dK:"{<robocorp.log._robo_logger._RoboLogger object at 0x000001C4EC272900>: 1, <robocorp.log._robo_logger._RoboLogger object at 0x000001C4EC4A8D70>: 1}"
+TBV dJ|M|dK
+M dL:"robo_logger"
+M dM:"_RoboLogger"
+M dN:"<robocorp.log._robo_logger._RoboLogger object at 0x000001C4EC272900>"
+TBV dL|dM|dN
+M dO:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\robocorp\\log\\_robo_logger.py"
+M dP:"new_func"
+M dQ:"return func(self, *args, **kwargs)"
+TBE dO|20|dP|dQ
+TBV c3|dM|dN
+M dR:"args"
+M dS:"()"
+TBV dR|am|dS
+TBV 8|M|9
+M dT:"func"
+M dU:"function"
+M dV:"<function _RoboLogger.process_snapshot at 0x000001C4EC5BA3E0>"
+TBV dT|dU|dV
+M dW:"return self._robot_output_impl.process_snapshot(hide_vars)"
+TBE dO|416|dH|dW
+TBV c3|dM|dN
+M dX:"hide_vars"
+TBV dX|at|dE
+M dY:"C:\\ProgramData\\robocorp\\ht\\5ee5b22_b1f3c24_1c0bc041\\Lib\\site-packages\\robocorp\\log\\_robo_output_impl.py"
+M dZ:"self._dump_threads(hide_vars)"
+TBE dY|747|dH|dZ
+M d0:"_RoboOutputImpl"
+M d1:"<robocorp.log._robo_output_impl._RoboOutputImpl object at 0x000001C4EB1783B0>"
+TBV c3|d0|d1
+TBV dX|at|dE
+TBV di|dj|dk
+M d2:"entry_id"
+M d3:"'ps_0'"
+TBV d2|Y|d3
+M d4:"entry_type"
+M d5:"'process_snapshot'"
+TBV d4|Y|d5
+M d6:"psutil"
+M d7:"<module 'psutil' from 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\psutil\\\\__init__.py'>"
+TBV d6|dj|d7
+M d8:"AccessDenied"
+M d9:"type"
+M ea:"<class 'psutil.AccessDenied'>"
+TBV d8|d9|ea
+M eb:"NoSuchProcess"
+M ec:"<class 'psutil.NoSuchProcess'>"
+TBV eb|d9|ec
+M ed:"ZombieProcess"
+M ee:"<class 'psutil.ZombieProcess'>"
+TBV ed|d9|ee
+M ef:"curr_process"
+M eg:"Process"
+M eh:"psutil.Process(pid=7040, name='python.exe', status='running', started='22:46:38')"
+TBV ef|eg|eh
+M ei:"log_info"
+M ej:"<function _RoboOutputImpl.process_snapshot.<locals>.log_info at 0x000001C4EC630FE0>"
+TBV ei|dU|ej
+M ek:"memory_info"
+M el:"'Total: 15.2 G, Available: 2.3 G, Used: 85.1 %'"
+TBV ek|Y|el
+M em:"child_i"
+M en:"0"
+TBV em|ay|en
+M eo:"child"
+TBV eo|eg|eh
+M ep:"name"
+M eq:"'python.exe'"
+TBV ep|Y|eq
+M er:"'running'"
+TBV ax|Y|er
+M es:"create_time"
+M et:"'22:46:38'"
+TBV es|Y|et
+M eu:"ppid"
+M ev:"'30192'"
+TBV eu|Y|ev
+M ew:"cmdline"
+M ex:"'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\python.exe -m robocorp.tasks run consumer.py'"
+TBV ew|Y|ex
+M ey:"rss"
+M ez:"'54.5 M'"
+TBV ey|Y|ez
+M eA:"vms"
+M eB:"'41.4 M'"
+TBV eA|Y|eB
+M eC:"proc_memory_info"
+M eD:"pmem"
+M eE:"pmem(rss=57143296, vms=43397120, num_page_faults=106427, peak_wset=59392000, wset=57143296, peak_paged_pool=189888, paged_pool=189648, peak_nonpaged_pool=24224, nonpaged_pool=24048, pagefile=43397120, peak_pagefile=46383104, private=43397120)"
+TBV eC|eD|eE
+M eF:"'Current Process: python.exe (pid: 7040, status: running)\\nCommand Line: C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\python.exe -m robocorp.tasks run consumer.py\\nStarted: 22:46:38\\nParent pid: 30192\\nResident Set Size: 54.5 M\\nVirtual Memory Size: 41.4 M'"
+TBV aP|Y|eF
+M eG:"_dump_threads"
+M eH:"stack.append((f, f.f_lineno))"
+TBE dY|768|eG|eH
+TBV c3|d0|d1
+TBV dX|at|dE
+M eI:"thread_id"
+M eJ:"16368"
+TBV eI|ay|eJ
+M eK:"frame"
+M eL:"<frame at 0x000001C4EC624E10, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\_robo_output_impl.py', line 772, code _dump_threads>"
+TBV eK|eK|eL
+M eM:"thread"
+M eN:"_MainThread"
+M eO:"<_MainThread(MainThread, started 16368)>"
+TBV eM|eN|eO
+M eP:"title"
+M eQ:"'MainThread|Thread ID: 16368 (non daemon)'"
+TBV eP|Y|eQ
+M eR:"f"
+M eS:"<frame at 0x000001C4EBA82E80, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\tasks\\\\_commands.py', line 494, code run>"
+TBV eR|eK|eS
+M eT:"stack"
+M eU:"list"
+M eV:"[(<frame at 0x000001C4EDE44FB0, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\__init__.py', line 268, code process_snapshot>, 268), (<frame at 0x000001C4EEA6E500, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\_robo_logger.py', line 20, code new_func>, 20), (<frame at 0x000001C4EFF35B40, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\_robo_logger.py', line 416, code process_snapshot>, 416), (<frame at 0x000001C4EEA558A0, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\_robo_output_impl.py', line 747, code process_snapshot>, 747), (<frame at 0x000001C4EC624E10, file 'C:\\\\ProgramData\\\\robocorp\\\\ht\\\\5ee5b22_b1f3c24_1c0bc041\\\\Lib\\\\site-packages\\\\robocorp\\\\log\\\\_robo_output_impl.py', line 772, code _dump_threads>, 768)]"
+TBV eT|eU|eV
+ETD 6.15
+EPS 6.15
+ET h|e|6.186
+ER h|6.186
